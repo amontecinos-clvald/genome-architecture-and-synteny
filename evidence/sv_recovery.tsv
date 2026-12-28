@@ -1,0 +1,4 @@
+type	truth_start0	truth_length	recovered_with_tolerance
+INS	25000	320	True
+DEL	60000	400	True
+INV_CANDIDATE	85000	20000	True

@@ -1,0 +1,2 @@
+truth	inferred	correct_up_to_reversal
+ctg_03,ctg_01,ctg_04,ctg_02	ctg_02,ctg_04,ctg_01,ctg_03	True

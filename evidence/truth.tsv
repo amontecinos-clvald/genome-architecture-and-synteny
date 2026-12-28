@@ -1,0 +1,4 @@
+type	ref_start_0	ref_end_0	length
+INS	25000	25000	320
+DEL	60000	60400	400
+INV	85000	105000	20000

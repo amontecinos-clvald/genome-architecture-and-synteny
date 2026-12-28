@@ -1,0 +1,4 @@
+type	reference	start0	end0	length
+DEL	chr01	59999	60399	400
+INS	chr01	25000	25000	320
+INV_CANDIDATE	chr01	85000	105000	20000

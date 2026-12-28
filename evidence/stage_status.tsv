@@ -1,0 +1,5 @@
+project	stage	status	scope
+P12	contact_graph	PASS	Toy contact-order test; not Hi-C/Pore-C
+P12	minimap2	PASS	2 original alignment records; 1 supplementary reverse gap alignments
+P12	structural_edits	PASS	3/3 planted edits recovered; not a general SV caller
+P12	Hi-C/Pore-C	PENDING	No contact-read library or external scaffolder tested
